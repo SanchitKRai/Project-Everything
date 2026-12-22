@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Cortex frontend / local configuration and data
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env.*
+!.env.example
+private-data/
+uploads/
+*.key
+*.pem
